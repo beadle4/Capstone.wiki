@@ -7,6 +7,6 @@ There is a common perception that Merger and Acquisition (M&A) deals are not usu
 3. Revenue before and after transactions (SEC Public Dataset)
 4. Earnings per share before and after transactions (US historical stock prices w/ earnings data 20 years of daily stock prices - Kaggle)
 5. Operating Margin before and after transactions (SEC Public Dataset)
-6.EBITDA before and after transactions (SEC Public Dataset)
+6. EBITDA before and after transactions (SEC Public Dataset)
 
 Although overall business models may change and it is not a perfect assessment, the general success/growth or opposite result should be apparent.
